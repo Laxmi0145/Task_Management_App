@@ -1,0 +1,15 @@
+@baseUrl = https://symmetrical-parakeet-v6j4q5qg4p4jcwpwg-8080.app.github.dev
+
+### ✅ Create Task
+POST {{baseUrl}}/api/task
+Content-Type: application/json
+Accept: application/json
+
+{
+  "title": "Learn Spring Boot",
+  "description": "Task app backend"
+}
+
+### ✅ Get All Tasks
+GET {{baseUrl}}/api/task/getAllTasks
+Accept: application/json
